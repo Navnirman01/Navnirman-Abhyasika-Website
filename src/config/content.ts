@@ -1,0 +1,165 @@
+/** Editable site text. Bilingual { en, mr }. Items marked SAMPLE/PLACEHOLDER must be replaced by the owner. */
+export interface L {
+  en: string;
+  mr: string;
+}
+
+/** PLACEHOLDER numbers — edit before go-live. Desks (107) is a confirmed fact. */
+export const COUNTERS = [
+  { value: 107, suffix: '', label: { en: 'Study desks', mr: 'अभ्यास डेस्क' } },
+  { value: 500, suffix: '+', label: { en: 'Students guided (placeholder)', mr: 'मार्गदर्शित विद्यार्थी (नमुना)' } },
+  { value: 5, suffix: '+', label: { en: 'Years of service (placeholder)', mr: 'वर्षांची सेवा (नमुना)' } },
+  { value: 25, suffix: '+', label: { en: 'Events held (placeholder)', mr: 'आयोजित कार्यक्रम (नमुना)' } },
+];
+
+export const TRUST_CHIPS: L[] = [
+  { en: '107 Desks', mr: '१०७ डेस्क' },
+  { en: 'AC / Silent Study Halls', mr: 'AC / शांत अभ्यास हॉल' },
+  { en: 'Separate Girls Hall', mr: 'मुलींसाठी स्वतंत्र हॉल' },
+  { en: '2 Branches in Malegaon', mr: 'मालेगावमध्ये २ शाखा' },
+];
+
+export const ABOUT = {
+  story: {
+    en: 'Navnirman Abhyasika is a disciplined, distraction-free study library in Malegaon built for students who are serious about their goals — MPSC, UPSC, Police Bharti, Banking, Railway, NEET, JEE and college studies.',
+    mr: 'नवनिर्माण अभ्यासिका ही मालेगावमधील शिस्तबद्ध आणि शांत अभ्यासिका आहे — MPSC, UPSC, पोलीस भरती, बँकिंग, रेल्वे, NEET, JEE आणि कॉलेज अभ्यासासाठी गंभीर विद्यार्थ्यांसाठी.',
+  } as L,
+  mission: {
+    en: 'Our mission: give every aspirant a calm, affordable and motivating place to build the habit of daily study.',
+    mr: 'आमचे ध्येय: प्रत्येक विद्यार्थ्याला रोजच्या अभ्यासाची सवय लावणारी शांत, परवडणारी आणि प्रेरणादायी जागा देणे.',
+  } as L,
+  reasons: [
+    { icon: 'volume-x', title: { en: 'Silent & focused', mr: 'शांत वातावरण' }, text: { en: 'Strict silence so every hour counts.', mr: 'प्रत्येक तास उपयोगी ठरावा म्हणून कडक शांतता.' } },
+    { icon: 'users', title: { en: 'Like-minded peers', mr: 'समविचारी मित्र' }, text: { en: 'Study alongside serious aspirants.', mr: 'गंभीर विद्यार्थ्यांसोबत अभ्यास.' } },
+    { icon: 'mic', title: { en: 'Events & guidance', mr: 'कार्यक्रम व मार्गदर्शन' }, text: { en: 'Seminars, mock tests and talks.', mr: 'सेमिनार, मॉक टेस्ट आणि व्याख्याने.' } },
+  ],
+};
+
+/** Set enabled:false to hide any item. */
+export const FACILITIES = [
+  { icon: 'volume-x', enabled: true, title: { en: 'Silent environment', mr: 'शांत वातावरण' } },
+  { icon: 'wifi', enabled: true, title: { en: 'High-speed Wi-Fi', mr: 'हाय-स्पीड Wi-Fi' } },
+  { icon: 'lamp', enabled: true, title: { en: 'Desks with reading light', mr: 'रीडिंग लाईटसह डेस्क' } },
+  { icon: 'plug', enabled: true, title: { en: 'Charging points', mr: 'चार्जिंग पॉईंट' } },
+  { icon: 'droplets', enabled: true, title: { en: 'Drinking water', mr: 'पिण्याचे पाणी' } },
+  { icon: 'cctv', enabled: true, title: { en: 'CCTV security', mr: 'CCTV सुरक्षा' } },
+  { icon: 'newspaper', enabled: true, title: { en: 'Newspaper & reference corner', mr: 'वृत्तपत्र व संदर्भ कोपरा' } },
+  { icon: 'lock', enabled: true, title: { en: 'Lockers', mr: 'लॉकर' } },
+  { icon: 'clock', enabled: true, title: { en: 'Long study hours', mr: 'दीर्घ अभ्यास वेळ' } },
+  { icon: 'bath', enabled: true, title: { en: 'Washrooms', mr: 'स्वच्छतागृह' } },
+  { icon: 'parking', enabled: true, title: { en: 'Parking', mr: 'पार्किंग' } },
+];
+
+export const HALLS = [
+  { id: 'regular', badge: 'General', title: { en: 'Regular Hall', mr: 'रेग्युलर हॉल' }, sub: { en: 'General', mr: 'सामान्य' }, text: { en: 'Comfortable, silent seating for all general students and college learners.', mr: 'सर्व सामान्य व कॉलेज विद्यार्थ्यांसाठी आरामदायी, शांत आसन व्यवस्था.' }, accent: '#3767C8' },
+  { id: 'standard', badge: 'MPSC', title: { en: 'Standard Hall', mr: 'स्टँडर्ड हॉल' }, sub: { en: 'MPSC', mr: 'MPSC' }, text: { en: 'A premium focused hall designed for MPSC and other competitive exam aspirants.', mr: 'MPSC व इतर स्पर्धा परीक्षा विद्यार्थ्यांसाठी खास तयार केलेला हॉल.' }, accent: '#E99A32' },
+  { id: 'girls', badge: 'Girls', title: { en: 'Regular Girls Hall', mr: 'रेग्युलर गर्ल्स हॉल' }, sub: { en: 'Separate hall for girls', mr: 'मुलींसाठी स्वतंत्र हॉल' }, text: { en: 'A safe, separate, CCTV-monitored hall so girls can study with complete comfort.', mr: 'मुलींना निश्चिंत अभ्यासासाठी सुरक्षित, स्वतंत्र, CCTV निगराणीखालील हॉल.' }, accent: '#159B68' },
+];
+
+/** price: number (₹) or null => "Call for fees". Never invent prices. */
+export const PLANS: { id: string; title: L; period: L; price: number | null; popular?: boolean }[] = [
+  { id: 'monthly', title: { en: 'Monthly', mr: 'मासिक' }, period: { en: '1 month', mr: '१ महिना' }, price: null },
+  { id: 'quarterly', title: { en: 'Quarterly', mr: 'त्रैमासिक' }, period: { en: '3 months', mr: '३ महिने' }, price: null, popular: true },
+  { id: 'half', title: { en: 'Half-yearly', mr: 'सहामाही' }, period: { en: '6 months', mr: '६ महिने' }, price: null },
+  { id: 'yearly', title: { en: 'Yearly', mr: 'वार्षिक' }, period: { en: '12 months', mr: '१२ महिने' }, price: null },
+];
+
+export const PLAN_FEATURES: L[] = [
+  { en: 'Reserved desk', mr: 'राखीव डेस्क' },
+  { en: 'Wi-Fi & charging', mr: 'Wi-Fi व चार्जिंग' },
+  { en: 'Silent hall access', mr: 'शांत हॉल प्रवेश' },
+  { en: 'Event & seminar updates', mr: 'कार्यक्रमांची माहिती' },
+];
+
+/** Gallery: swap the files in /public/gallery with real photos (keep names or edit here). */
+export const GALLERY = [
+  { src: '/gallery/hall-1.jpg', alt: 'Study hall with rows of desks (illustration)', w: 800, h: 600 },
+  { src: '/gallery/hall-2.jpg', alt: 'Standard hall desks (illustration)', w: 800, h: 600 },
+  { src: '/gallery/hall-3.jpg', alt: 'Regular hall (illustration)', w: 800, h: 600 },
+  { src: '/gallery/hall-4.jpg', alt: 'Girls hall (illustration)', w: 800, h: 600 },
+  { src: '/gallery/hall-5.jpg', alt: 'Reading area (illustration)', w: 800, h: 600 },
+  { src: '/gallery/hall-6.jpg', alt: 'Silent study space (illustration)', w: 800, h: 600 },
+];
+
+/** SAMPLE testimonials — replace with real ones. */
+export const TESTIMONIALS: { name: string; role: L; text: L }[] = [
+  { name: 'Sample Student A', role: { en: 'MPSC aspirant (sample)', mr: 'MPSC विद्यार्थी (नमुना)' }, text: { en: 'The silence and discipline here helped me study 8 hours a day. (Sample review)', mr: 'येथील शांतता आणि शिस्तीमुळे मी रोज ८ तास अभ्यास करू शकलो. (नमुना अभिप्राय)' } },
+  { name: 'Sample Student B', role: { en: 'College student (sample)', mr: 'कॉलेज विद्यार्थिनी (नमुना)' }, text: { en: 'The girls hall is safe and comfortable. My parents are relaxed. (Sample review)', mr: 'गर्ल्स हॉल सुरक्षित व आरामदायी आहे. पालक निश्चिंत असतात. (नमुना अभिप्राय)' } },
+  { name: 'Sample Student C', role: { en: 'Police Bharti aspirant (sample)', mr: 'पोलीस भरती विद्यार्थी (नमुना)' }, text: { en: 'The seminars and mock tests keep me motivated. (Sample review)', mr: 'सेमिनार आणि मॉक टेस्टमुळे प्रेरणा टिकून राहते. (नमुना अभिप्राय)' } },
+];
+
+export const FAQS: { q: L; a: L }[] = [
+  { q: { en: 'What are the timings?', mr: 'वेळ काय आहे?' }, a: { en: 'Both branches are open 6:00 AM – 11:00 PM (confirm on call as timings may be updated).', mr: 'दोन्ही शाखा सकाळी ६:०० ते रात्री ११:०० खुल्या आहेत (वेळेत बदल असू शकतो, कृपया फोनवर खात्री करा).' } },
+  { q: { en: 'How do I take admission?', mr: 'प्रवेश कसा घ्यावा?' }, a: { en: 'Call or WhatsApp us, visit a branch, choose a hall and plan, and your desk is reserved.', mr: 'आम्हाला कॉल/WhatsApp करा, शाखेला भेट द्या, हॉल व प्लॅन निवडा — तुमचा डेस्क राखीव होईल.' } },
+  { q: { en: 'Which documents are needed?', mr: 'कोणती कागदपत्रे लागतात?' }, a: { en: 'Usually a photo ID and a passport-size photo. Please confirm with the branch.', mr: 'साधारणपणे ओळखपत्र आणि पासपोर्ट फोटो. कृपया शाखेत खात्री करा.' } },
+  { q: { en: 'Is the girls hall safe?', mr: 'गर्ल्स हॉल सुरक्षित आहे का?' }, a: { en: 'Yes. It is a separate hall with CCTV monitoring.', mr: 'होय. हा स्वतंत्र हॉल असून CCTV निगराणी आहे.' } },
+  { q: { en: 'What are the fees?', mr: 'फी किती आहे?' }, a: { en: 'Fees depend on the hall and plan. Please call or WhatsApp for the latest fees.', mr: 'फी हॉल व प्लॅननुसार बदलते. ताज्या फीसाठी कॉल/WhatsApp करा.' } },
+  { q: { en: 'Is there a trial day?', mr: 'ट्रायल दिवस मिळतो का?' }, a: { en: 'Please ask at the branch — we will be happy to arrange a visit.', mr: 'कृपया शाखेत विचारा — भेटीची व्यवस्था करण्यात आम्हाला आनंद होईल.' } },
+  { q: { en: 'How do I register for an event?', mr: 'कार्यक्रमासाठी नोंदणी कशी करावी?' }, a: { en: 'Use the “Register on WhatsApp” button on the event card.', mr: 'कार्यक्रमाच्या कार्डवरील “WhatsApp वर नोंदणी” बटण वापरा.' } },
+];
+
+/** New-design copy. Edit freely. */
+export const HERO_TEXT = {
+  badge: { en: 'Your Success, Our Priority', mr: 'तुमचे यश, आमचे प्राधान्य' } as L,
+  line: { en: 'Silent Environment  •  Right Guidance  •  Bright Future', mr: 'शांत वातावरण  •  योग्य मार्गदर्शन  •  उज्ज्वल भविष्य' } as L,
+  desc: { en: 'A perfect study space for students, with comfortable seating, modern facilities and a peaceful environment.', mr: 'विद्यार्थ्यांसाठी आरामदायी बैठक व्यवस्था, आधुनिक सुविधा आणि शांत वातावरण असलेली उत्तम अभ्यासिका.' } as L,
+  quote: 'Dream Big,\nStudy Hard,\nAchieve More…',
+  location: { en: 'Our Location', mr: 'आमचे ठिकाण' } as L,
+};
+
+export const STRIP: { icon: string; title: L; sub: L }[] = [
+  { icon: 'users', title: { en: '107', mr: '१०७' }, sub: { en: 'Study Desks', mr: 'अभ्यास डेस्क' } },
+  { icon: 'building', title: { en: '2', mr: '२' }, sub: { en: 'Branches', mr: 'शाखा' } },
+  { icon: 'wifi', title: { en: 'High Speed', mr: 'हाय स्पीड' }, sub: { en: 'Wi-Fi', mr: 'Wi-Fi' } },
+  { icon: 'cctv', title: { en: 'CCTV', mr: 'CCTV' }, sub: { en: 'Surveillance', mr: 'निगराणी' } },
+  { icon: 'snowflake', title: { en: 'AC / Fresh Air', mr: 'AC / खेळती हवा' }, sub: { en: 'Comfortable halls', mr: 'आरामदायी हॉल' } },
+  { icon: 'coffee', title: { en: 'Clean & Quiet', mr: 'स्वच्छ व शांत' }, sub: { en: 'Environment', mr: 'वातावरण' } },
+];
+
+export const WHY_POINTS: L[] = [
+  { en: 'Silent, distraction-free environment', mr: 'शांत, व्यत्यय-मुक्त वातावरण' },
+  { en: 'Comfortable desks with reading light', mr: 'रीडिंग लाईटसह आरामदायी डेस्क' },
+  { en: 'Separate, safe hall for girls', mr: 'मुलींसाठी स्वतंत्र, सुरक्षित हॉल' },
+  { en: 'Halls for MPSC and general students', mr: 'MPSC व सामान्य विद्यार्थ्यांसाठी हॉल' },
+  { en: 'Seminars, mock tests & guidance events', mr: 'सेमिनार, मॉक टेस्ट व मार्गदर्शन कार्यक्रम' },
+];
+
+export const UI2 = {
+  newAdmission: { en: 'New Admission', mr: 'नवीन प्रवेश' } as L,
+  studentsSay: { en: 'What Our Students Say', mr: 'आमचे विद्यार्थी काय म्हणतात' } as L,
+  studentsSub: { en: 'Real Experiences. Real Success.', mr: 'खरे अनुभव. खरे यश.' } as L,
+  contactUs: { en: 'Contact Us', mr: 'संपर्क करा' } as L,
+  contactSub: { en: 'Get in Touch with Us', mr: 'आमच्याशी संपर्क साधा' } as L,
+  chatWa: { en: 'Chat on WhatsApp', mr: 'WhatsApp वर चॅट करा' } as L,
+  viewMaps: { en: 'View on Google Maps', mr: 'Google Maps वर पहा' } as L,
+  why: { en: 'Why Choose Us?', mr: 'आम्हाला का निवडावे?' } as L,
+  whyText: { en: 'At Navnirman Abhyasika we give you a calm, focused place to build the habit of daily study and reach your goals.', mr: 'नवनिर्माण अभ्यासिकेत रोजच्या अभ्यासाची सवय लावणारी शांत, एकाग्र जागा मिळते — तुमच्या ध्येयासाठी.' } as L,
+  knowMore: { en: 'Know More', mr: 'अधिक जाणून घ्या' } as L,
+  gallery: { en: 'Our Gallery', mr: 'आमची गॅलरी' } as L,
+  gallerySub: { en: 'See Our Study Center', mr: 'आमचे अभ्यास केंद्र पहा' } as L,
+  viewAll: { en: 'View All', mr: 'सर्व पहा' } as L,
+  seatTitle: { en: 'Seat Availability', mr: 'सीट उपलब्धता' } as L,
+  seatTotal: { en: 'Total desks', mr: 'एकूण डेस्क' } as L,
+  seatHalls: { en: 'Halls', mr: 'हॉल' } as L,
+  seatBranches: { en: 'Branches', mr: 'शाखा' } as L,
+  seatBtn: { en: 'Check seats on WhatsApp', mr: 'WhatsApp वर सीट विचारा' } as L,
+  enrollTitle: { en: 'Ready to Enroll?', mr: 'प्रवेश घेण्यास तयार?' } as L,
+  enrollText: { en: 'Fill the form and book your seat today!', mr: 'फॉर्म भरा आणि आजच तुमची सीट बुक करा!' } as L,
+  enrollBtn: { en: 'Online Enrollment', mr: 'ऑनलाइन नोंदणी' } as L,
+  enrollNow: { en: 'Enroll Now', mr: 'प्रवेश घ्या' } as L,
+  sendMsg: { en: 'Send Message', mr: 'संदेश पाठवा' } as L,
+};
+
+export const FACILITY_DESC: Record<string, L> = {
+  'volume-x': { en: 'Strict silence for deep, focused study', mr: 'एकाग्र अभ्यासासाठी कडक शांतता' },
+  wifi: { en: 'Fast internet for online classes and research', mr: 'ऑनलाइन अभ्यासासाठी वेगवान इंटरनेट' },
+  lamp: { en: 'A personal reading light at every desk', mr: 'प्रत्येक डेस्कवर स्वतंत्र रीडिंग लाईट' },
+  plug: { en: 'Power sockets for your laptop and phone', mr: 'लॅपटॉप व मोबाईलसाठी चार्जिंग सोय' },
+  droplets: { en: 'Clean drinking water available', mr: 'स्वच्छ पिण्याचे पाणी उपलब्ध' },
+  cctv: { en: 'Camera monitored for everyone’s safety', mr: 'सर्वांच्या सुरक्षेसाठी कॅमेरा निगराणी' },
+  newspaper: { en: 'Daily newspapers and reference material', mr: 'रोजची वृत्तपत्रे व संदर्भ साहित्य' },
+  lock: { en: 'Keep your books and belongings safe', mr: 'पुस्तके व वस्तू सुरक्षित ठेवा' },
+  clock: { en: 'Study at your own pace through the day', mr: 'दिवसभर तुमच्या गतीने अभ्यास करा' },
+  bath: { en: 'Clean and well-kept washrooms', mr: 'स्वच्छ व नीटनेटकी स्वच्छतागृहे' },
+  parking: { en: 'Space to park your vehicle', mr: 'वाहन उभे करण्यासाठी जागा' },
+};

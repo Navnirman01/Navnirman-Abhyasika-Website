@@ -1,0 +1,33 @@
+{
+  "nav": {"home":"Home","about":"About","facilities":"Facilities","halls":"Desk Details","fees":"Fees","events":"Events","branches":"Branches","gallery":"Gallery","contact":"Contact"},
+  "callNow": "Call Now",
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "directions": "Directions",
+  "getDirections": "Get Directions",
+  "skip": "Skip to content",
+  "hero": {"h1":"तुमच्या यशाचा पाया — नवनिर्माण अभ्यासिका","sub":"Your foundation for success.","book":"Book a Seat on WhatsApp","callCta":"Call {phone}"},
+  "sections": {
+    "about":{"eyebrow":"About us","title":"A place built for focus"},
+    "facilities":{"eyebrow":"Facilities","title":"Everything you need to study well"},
+    "halls":{"eyebrow":"Halls","title":"Choose your study hall"},
+    "fees":{"eyebrow":"Fees & Plans","title":"Simple, flexible plans","note":"Fees depend on the hall. Contact us for the latest fees."},
+    "events":{"eyebrow":"Navnirman Events","title":"Seminars, talks & mock tests","host":"Want us to host an event?","hostText":"Organise with us — seminars, guidance sessions and more.","hostBtn":"Event enquiry"},
+    "branches":{"eyebrow":"Branches","title":"Two branches in Malegaon"},
+    "gallery":{"eyebrow":"Gallery","title":"A look inside"},
+    "testimonials":{"eyebrow":"Testimonials","title":"What students say"},
+    "faq":{"eyebrow":"FAQ","title":"Questions answered"},
+    "contact":{"eyebrow":"Contact","title":"Talk to us","text":"Tell us what you need and we will call you shortly."}
+  },
+  "plans": {"callForFees":"Call for fees","contactFees":"Contact for latest fees","enquire":"Enquire on WhatsApp","popular":"Popular"},
+  "events": {"next":"Next event","upcoming":"Upcoming","open":"Registration Open","completed":"Completed","past":"Past events","all":"All","register":"Register on WhatsApp","calendar":"Add to calendar (.ics)","none":"No events here yet.","viewAll":"View all events","days":"Days","hours":"Hours","mins":"Mins","secs":"Secs","sample":"Sample"},
+  "branch": {"timings":"Timings","mapSoon":"Map coming soon","tab":"View map"},
+  "form": {
+    "name":"Full name","mobile":"Mobile number","email":"Email (optional)","branch":"Preferred branch","interest":"I am interested in","message":"Message (optional)","consent":"I agree to be contacted on call/WhatsApp","submit":"Send enquiry","sending":"Sending…",
+    "success":"Thank you! We will call you shortly.","continueWa":"Continue on WhatsApp","error":"Something went wrong. Please call or WhatsApp us instead.","callInstead":"Call us instead","waInstead":"WhatsApp us",
+    "errors":{"nameReq":"Please enter your name","mobileInvalid":"Enter a valid 10-digit mobile number","emailInvalid":"Enter a valid email","msgLong":"Max 800 characters","consentReq":"Please accept to continue"}
+  },
+  "footer": {"links":"Quick links","branches":"Branches","contact":"Contact","rights":"All rights reserved.","privacy":"Privacy note","privacyText":"We only use your details to reply to your enquiry. We do not sell or share them."},
+  "notFound": {"title":"Page not found","back":"Back to home"},
+  "mobileBar": {"call":"Call","wa":"WhatsApp","dir":"Directions"}
+}
