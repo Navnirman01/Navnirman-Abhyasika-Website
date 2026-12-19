@@ -42,25 +42,28 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <div className="flex items-center gap-2">
-          <button onClick={() => setLang(lang === 'mr' ? 'en' : 'mr')} className="btn gap-1.5 whitespace-nowrap border border-brand/30 bg-brand/5 px-3.5 text-brand hover:bg-brand hover:text-white" aria-label={lang === 'mr' ? 'Switch to English' : 'मराठी वर स्विच करा'}>
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <button onClick={() => setLang(lang === 'mr' ? 'en' : 'mr')} className="btn min-h-[40px] gap-1.5 whitespace-nowrap border border-brand/30 bg-brand/5 px-2.5 text-xs text-brand hover:bg-brand hover:text-white sm:min-h-[44px] sm:px-3.5 sm:text-sm" aria-label={lang === 'mr' ? 'Switch to English' : 'मराठी वर स्विच करा'}>
             <Globe size={15} className="hidden sm:block" aria-hidden="true" />{lang === 'mr' ? 'EN' : 'मराठी'}
           </button>
           <Link to="/contact" className="btn hidden whitespace-nowrap bg-gradient-to-r from-accent to-[#f2b04f] px-5 font-bold text-navy shadow-lg shadow-accent/40 transition hover:-translate-y-0.5 hover:shadow-xl sm:inline-flex">{l(UI2.enrollNow)} <span className="flex h-6 w-6 items-center justify-center rounded-full bg-navy text-white"><ArrowRight size={14} aria-hidden="true" /></span></Link>
-          <button onClick={() => setOpen((o) => !o)} className="btn h-11 w-11 border border-navy/20 p-0 text-navy xl:hidden" aria-expanded={open} aria-label="Menu">
+          <button onClick={() => setOpen((o) => !o)} className="btn h-10 w-10 min-h-[40px] border border-navy/20 p-0 text-navy sm:h-11 sm:w-11 xl:hidden" aria-expanded={open} aria-label="Menu">
             {open ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
       </nav>
       {open && (
-        <div className="container-x mt-3 xl:hidden">
-          <ul className="card p-3">
-            {LINKS.map((k) => (
-              <li key={k.key}>
-                <Link to={k.to} className={`block rounded-xl px-4 py-3 text-base font-semibold ${active(k.match) ? 'bg-navy text-white' : 'text-navy hover:bg-navy/5'}`}>{t(`nav.${k.key}`)}</Link>
-              </li>
-            ))}
-          </ul>
+        <div className="container-x mt-2.5 xl:hidden">
+          <div className="card p-2.5 shadow-xl ring-1 ring-navy/5">
+            <ul className="space-y-1">
+              {LINKS.map((k) => (
+                <li key={k.key}>
+                  <Link to={k.to} className={`flex min-h-[44px] items-center rounded-xl px-4 py-2.5 text-sm font-semibold ${active(k.match) ? 'bg-navy text-white' : 'text-navy hover:bg-navy/5'}`}>{t(`nav.${k.key}`)}</Link>
+                </li>
+              ))}
+            </ul>
+            <Link to="/contact" className="btn-accent mt-2.5 w-full sm:hidden">{l(UI2.enrollNow)} <ArrowRight size={15} aria-hidden="true" /></Link>
+          </div>
         </div>
       )}
     </header>

@@ -11,7 +11,7 @@ import { useReducedMotion } from '../hooks/useReducedMotion';
 function FlipBook() {
   const reduced = useReducedMotion();
   return (
-    <div className="perspective mx-auto h-56 w-44" aria-hidden="true">
+    <div className="perspective mx-auto h-44 w-36 sm:h-56 sm:w-44" aria-hidden="true">
       <div className="relative h-full w-full" style={{ transformStyle: 'preserve-3d' }}>
         <div className="absolute inset-0 rounded-r-xl bg-white shadow-soft" />
         <motion.div

@@ -29,17 +29,22 @@ export default function BottomRow() {
           <h2 className="font-mr text-3xl font-extrabold">{l(UI2.studentsSay)}</h2>
           <span className="mt-2 block h-1 w-10 rounded-full bg-accent" />
           <p className="mt-2 text-sm text-navy/60">{l(UI2.studentsSub)}</p>
-          <div className="mt-5 flex items-center gap-2" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} aria-roledescription="carousel">
-            <button onClick={() => setI((i + n - 1) % n)} aria-label="Previous" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white shadow-soft"><ChevronLeft size={18} /></button>
-            <figure className="flex min-h-[150px] flex-1 items-center gap-4 rounded-2xl bg-white p-4 shadow-soft ring-1 ring-navy/5" aria-live="polite">
-              <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-navy font-mr text-2xl font-extrabold text-white">{it.name.trim()[0]}</span>
-              <div>
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-2" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} aria-roledescription="carousel">
+            <button onClick={() => setI((i + n - 1) % n)} aria-label="Previous" className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white shadow-soft sm:flex"><ChevronLeft size={18} /></button>
+            <figure className="flex min-h-[140px] flex-1 items-center gap-3.5 rounded-2xl bg-white p-4 shadow-soft ring-1 ring-navy/5 sm:min-h-[150px] sm:gap-4" aria-live="polite">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-navy font-mr text-xl font-extrabold text-white sm:h-16 sm:w-16 sm:text-2xl">{it.name.trim()[0]}</span>
+              <div className="min-w-0">
                 <blockquote className="text-sm leading-relaxed text-navy/80">“{l(it.text)}”</blockquote>
                 <figcaption className="mt-2 text-xs"><b className="block text-sm text-navy">{it.name}</b><span className="text-navy/60">{l(it.role)}</span></figcaption>
                 <div className="mt-1 flex gap-0.5 text-accent" aria-label="5 stars">{[0, 1, 2, 3, 4].map((s) => <Star key={s} size={14} fill="currentColor" aria-hidden="true" />)}</div>
               </div>
             </figure>
-            <button onClick={() => setI((i + 1) % n)} aria-label="Next" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white shadow-soft"><ChevronRight size={18} /></button>
+            <button onClick={() => setI((i + 1) % n)} aria-label="Next" className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white shadow-soft sm:flex"><ChevronRight size={18} /></button>
+            <div className="flex items-center justify-center gap-3 sm:hidden">
+              <button onClick={() => setI((i + n - 1) % n)} aria-label="Previous" className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-soft ring-1 ring-navy/10"><ChevronLeft size={18} /></button>
+              <span className="text-xs font-semibold text-navy/60">{i + 1} / {n}</span>
+              <button onClick={() => setI((i + 1) % n)} aria-label="Next" className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-soft ring-1 ring-navy/10"><ChevronRight size={18} /></button>
+            </div>
           </div>
         </Reveal>
 

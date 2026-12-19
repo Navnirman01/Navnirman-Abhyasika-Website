@@ -50,18 +50,18 @@ export default function Halls() {
             const Icon = m.Icon;
             return (
               <Reveal key={h.id} delay={i * 0.1}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-soft ring-1 ring-navy/5">
-                  <div className="relative overflow-hidden px-6 pb-7 pt-6 text-white" style={{ background: `linear-gradient(135deg, ${h.accent}, ${m.dark})` }}>
+                <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-soft ring-1 ring-navy/5 sm:rounded-3xl">
+                  <div className="relative overflow-hidden px-5 pb-6 pt-5 text-white sm:px-6 sm:pb-7 sm:pt-6" style={{ background: `linear-gradient(135deg, ${h.accent}, ${m.dark})` }}>
                     <div aria-hidden className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-white/10" />
                     <div aria-hidden className="absolute -bottom-10 right-10 h-24 w-24 rounded-full bg-white/10" />
                     <div className="relative flex items-start justify-between">
                       <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-bold tracking-wide ring-1 ring-white/30 backdrop-blur">{h.badge}</span>
-                      <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/20 ring-1 ring-white/30 backdrop-blur"><Icon size={24} /></span>
+                      <span className="grid h-11 w-11 place-items-center rounded-2xl bg-white/20 ring-1 ring-white/30 backdrop-blur sm:h-12 sm:w-12"><Icon size={22} /></span>
                     </div>
-                    <h3 className="relative mt-5 font-mr text-2xl font-bold">{l(h.title)}</h3>
+                    <h3 className="relative mt-4 font-mr text-xl font-bold sm:mt-5 sm:text-2xl">{l(h.title)}</h3>
                     <p className="relative mt-0.5 text-sm font-semibold text-white/85">{l(h.sub)}</p>
                   </div>
-                  <div className="flex flex-1 flex-col p-6">
+                  <div className="flex flex-1 flex-col p-5 sm:p-6">
                     <p className="text-sm leading-relaxed text-navy/70">{l(h.text)}</p>
                     <ul className="mt-5 space-y-3 border-t border-navy/10 pt-5">
                       {m.points.map((p) => (
