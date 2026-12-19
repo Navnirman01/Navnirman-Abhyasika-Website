@@ -59,9 +59,9 @@ export const EVENTS: EventItem[] = [
 ];
 
 export const PAST_EVENT_PHOTOS: { src: string; alt: string }[] = [
-  { src: '/gallery/hall-1.jpg', alt: 'Past event photo 1 (placeholder)' },
-  { src: '/gallery/hall-2.jpg', alt: 'Past event photo 2 (placeholder)' },
-  { src: '/gallery/hall-3.jpg', alt: 'Past event photo 3 (placeholder)' },
+  { src: '/gallery/reception.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Reception & Office' },
+  { src: '/gallery/main-hall.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Main Study Hall' },
+  { src: '/gallery/girls-hall.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Separate Girls Hall' },
 ];
 
 /** Event is "past" when its date is before today (IST-agnostic, date only). */

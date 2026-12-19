@@ -15,7 +15,7 @@ import ContactSection from '../sections/ContactSection';
 export default function Home() {
   return (
     <>
-      <Seo title="नवनिर्माण अभ्यासिका | Navnirman Abhyasika – Study Library in Malegaon, Nashik" description="Silent study library in Malegaon, Nashik for MPSC, UPSC, Police Bharti, Banking, Railway, NEET, JEE and college students. 107 desks, separate girls hall, 2 branches." />
+      <Seo title="नवनिर्माण अभ्यासिका | Navnirman Abhyasika – Study Library in Malegaon, Nashik" description="Silent study library in Malegaon, Nashik for MPSC, UPSC, Police Bharti, Banking, Railway, NEET, JEE and college students. 210 desks, separate girls hall, 3 branches." />
       <div className="bg-gradient-to-b from-white via-[#f1f5fc] to-[#f5f7fc]">
         <Hero />
         <FeatureStrip />

@@ -23,7 +23,7 @@ export default function ContactSection() {
             {SITE.branches.map((b) => (
               <div key={b.id} className={card}><span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-navy text-white"><MapPin size={20} aria-hidden="true" /></span><span><b className="block">{b.name}</b><span className="text-sm text-navy/70">{b.address}</span></span></div>
             ))}
-            <MapEmbed branch={SITE.branches[1]} className="h-64" />
+            <MapEmbed branch={SITE.branches[0]} className="h-64" />
           </div>
         </div>
       </div>

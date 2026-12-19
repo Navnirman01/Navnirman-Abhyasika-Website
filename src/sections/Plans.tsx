@@ -12,7 +12,7 @@ export default function Plans() {
     <section id="fees" className="section bg-white">
       <div className="container-x">
         <SectionHeading eyebrow={t('sections.fees.eyebrow')} title={t('sections.fees.title')} text={t('sections.fees.note')} />
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
           {PLANS.map((p, i) => (
             <Reveal key={p.id} delay={i * 0.08}>
               <article className={`relative flex h-full flex-col rounded-2xl p-6 ${p.popular ? 'gradient-border shadow-glow' : 'card border border-navy/10'}`}>

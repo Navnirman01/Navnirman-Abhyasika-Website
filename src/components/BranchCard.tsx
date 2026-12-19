@@ -16,7 +16,7 @@ export default function BranchCard({ branch, showMap = true }: { branch: Branch;
       <div className="mt-5 flex flex-wrap gap-2">
         <a href={telHref} className="btn-blue"><Phone size={16} aria-hidden="true" />{t('call')}</a>
         <a href={waLink(`Namaskar! I would like to know about ${branch.name} of Navnirman Abhyasika (seats, fees and timings).`)} target="_blank" rel="noopener noreferrer" className="btn-green"><WhatsAppIcon width={16} height={16} />{t('whatsapp')}</a>
-        <a href={directionsHref(branch.mapLinkUrl)} target="_blank" rel="noopener noreferrer" className="btn-outline"><Navigation size={16} aria-hidden="true" />{t('getDirections')}</a>
+        <a href={directionsHref(branch.mapLinkUrl)} target="_blank" rel="noopener noreferrer" className="btn-accent"><Navigation size={16} aria-hidden="true" />{t('visitBranch')}</a>
       </div>
       {showMap && <MapEmbed branch={branch} className="mt-5 h-56" />}
     </article>

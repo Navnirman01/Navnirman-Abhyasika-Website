@@ -11,7 +11,7 @@ export default function MobileBar() {
     <div className="fixed inset-x-0 bottom-0 z-40 flex border-t border-white/10 bg-navy/95 backdrop-blur-xl md:hidden" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
       <a href={telHref} className={cls}><Phone size={18} aria-hidden="true" />{t('mobileBar.call')}</a>
       <a href={waLink()} target="_blank" rel="noopener noreferrer" className={`${cls} text-[#4ade9d]`}><WhatsAppIcon width={18} height={18} />{t('mobileBar.wa')}</a>
-      <a href={directionsHref(SITE.branches[1].mapLinkUrl)} target="_blank" rel="noopener noreferrer" className={cls}><MapPin size={18} aria-hidden="true" />{t('mobileBar.dir')}</a>
+      <a href={directionsHref(SITE.branches[0].mapLinkUrl)} target="_blank" rel="noopener noreferrer" className={cls}><MapPin size={18} aria-hidden="true" />{t('mobileBar.dir')}</a>
     </div>
   );
 }

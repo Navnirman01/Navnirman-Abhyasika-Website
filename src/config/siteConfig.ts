@@ -13,32 +13,24 @@ export const SITE = {
     'Namaskar! I would like to know more about Navnirman Abhyasika (seat availability, fees and timings).',
   email: 'navnirmanabhyasika01@gmail.com',
   city: 'Malegaon, Nashik, Maharashtra',
-  /** Used when a branch has no real map link yet. */
-  fallbackMapLink:
-    'https://www.google.com/maps/search/?api=1&query=Navnirman+Abhyasika+Malegaon+Nashik',
+  /** Used when a branch has no real map link yet — always points to Shakha 2. */
+  fallbackMapLink: 'https://maps.app.goo.gl/b35s5dMbZiUeTAmV9',
+  totalBranches: 3,
   branches: [
-    {
-      id: 'shakha-1',
-      name: 'Shakha 1',
-      address: 'TODO: full address of Shakha 1, Malegaon, Dist. Nashik',
-      mapEmbedUrl: 'TODO_GOOGLE_MAPS_EMBED_URL_1',
-      mapLinkUrl: 'TODO_GOOGLE_MAPS_SHARE_LINK_1',
-      timings: '6:00 AM – 11:00 PM',
-    },
     {
       id: 'shakha-2',
       name: 'Shakha 2',
-      address: 'TODO: full address of Shakha 2, Malegaon, Dist. Nashik',
+      address: 'Navnirman Abhyasika, Shakha 2, Malegaon, Dist. Nashik',
       mapEmbedUrl: 'https://www.google.com/maps?q=20.5577205,74.5204581&z=17&output=embed',
       mapLinkUrl: 'https://maps.app.goo.gl/b35s5dMbZiUeTAmV9',
-      timings: '6:00 AM – 11:00 PM',
+      timings: 'Open 24/7',
     },
   ],
   /** Leave '' to hide an icon automatically. */
   social: { instagram: '', facebook: '', youtube: '' },
   /** Public site URL used for SEO tags (update after go-live). */
   /** Optional hero photo: put a file in /public (e.g. '/hero.jpg') and set it here. Empty = animated 3D scene. */
-  heroImage: '/hero.jpg',
+  heroImage: '/hero-logo.png',
   siteUrl: 'https://navnirman-abhyasika.vercel.app',
 };
 

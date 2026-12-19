@@ -30,7 +30,7 @@ export default function Counters() {
   useEffect(() => { if (inView) setSeen(true); }, [inView]);
   return (
     <div ref={ref}>
-      <dl className="grid grid-cols-2 gap-4 rounded-2xl bg-navy p-5 text-white sm:grid-cols-4">
+      <dl className="grid grid-cols-3 gap-4 rounded-2xl bg-navy p-5 text-white">
         {COUNTERS.map((c) => (
           <div key={c.label.en} className="text-center">
             <dd className="text-3xl font-extrabold text-accent"><Count to={c.value} suffix={c.suffix} run={seen} /></dd>

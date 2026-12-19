@@ -20,7 +20,7 @@ export default function ContactForm() {
   const [sent, setSent] = useState<ContactValues | null>(null);
   const { register, handleSubmit, setValue, formState: { errors } } = useForm<ContactValues>({
     resolver: zodResolver(contactSchema),
-    defaultValues: { name: '', mobile: '', email: '', branch: 'No preference', interest: 'Seat booking', message: '', website: '' },
+    defaultValues: { name: '', mobile: '', email: '', branch: 'Shakha 2', interest: 'Seat booking', message: '', website: '' },
   });
 
   useEffect(() => {

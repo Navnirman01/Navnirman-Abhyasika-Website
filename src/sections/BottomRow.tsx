@@ -58,7 +58,7 @@ export default function BottomRow() {
           <div className="relative min-h-[170px] overflow-hidden rounded-2xl ring-1 ring-navy/10">
             <MapArt className="absolute inset-0 h-full w-full" />
             <div className="absolute left-[40%] top-[28%] flex items-start gap-1 text-xs font-semibold text-red-600"><MapPin size={28} fill="currentColor" className="text-red-500" aria-hidden="true" /><span className="mt-0.5 leading-tight">Navnirman<br />Abhyasika</span></div>
-            <a href={directionsHref(SITE.branches[1].mapLinkUrl)} target="_blank" rel="noopener noreferrer" className="absolute bottom-3 right-3 inline-flex min-h-[36px] items-center gap-1 rounded-full bg-white px-3 text-xs font-bold text-navy shadow-soft">{l(UI2.viewMaps)} <ArrowRight size={12} aria-hidden="true" /></a>
+            <a href={directionsHref(SITE.branches[0].mapLinkUrl)} target="_blank" rel="noopener noreferrer" className="absolute bottom-3 right-3 inline-flex min-h-[36px] items-center gap-1 rounded-full bg-white px-3 text-xs font-bold text-navy shadow-soft">{l(UI2.viewMaps)} <ArrowRight size={12} aria-hidden="true" /></a>
           </div>
         </Reveal>
 

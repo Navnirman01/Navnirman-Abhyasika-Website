@@ -4,19 +4,19 @@ export interface L {
   mr: string;
 }
 
-/** PLACEHOLDER numbers — edit before go-live. Desks (107) is a confirmed fact. */
+/** PLACEHOLDER numbers — edit before go-live. Desks (210) is a confirmed fact. */
 export const COUNTERS = [
-  { value: 107, suffix: '', label: { en: 'Study desks', mr: 'अभ्यास डेस्क' } },
-  { value: 500, suffix: '+', label: { en: 'Students guided (placeholder)', mr: 'मार्गदर्शित विद्यार्थी (नमुना)' } },
+  { value: 210, suffix: '', label: { en: 'Study desks', mr: 'अभ्यास डेस्क' } },
+  { value: 1, suffix: 'K+', label: { en: 'Students guided', mr: 'मार्गदर्शित विद्यार्थी' } },
   { value: 5, suffix: '+', label: { en: 'Years of service (placeholder)', mr: 'वर्षांची सेवा (नमुना)' } },
-  { value: 25, suffix: '+', label: { en: 'Events held (placeholder)', mr: 'आयोजित कार्यक्रम (नमुना)' } },
 ];
 
 export const TRUST_CHIPS: L[] = [
-  { en: '107 Desks', mr: '१०७ डेस्क' },
-  { en: 'AC / Silent Study Halls', mr: 'AC / शांत अभ्यास हॉल' },
+  { en: '210 Desks', mr: '२१० डेस्क' },
+  { en: 'Doctor Ortho Chair', mr: 'डॉक्टर ऑर्थो खुर्ची' },
+  { en: '24/7 • Power Backup', mr: '२४/७ • पॉवर बॅकअप' },
   { en: 'Separate Girls Hall', mr: 'मुलींसाठी स्वतंत्र हॉल' },
-  { en: '2 Branches in Malegaon', mr: 'मालेगावमध्ये २ शाखा' },
+  { en: '3 Branches in Malegaon', mr: 'मालेगावमध्ये ३ शाखा' },
 ];
 
 export const ABOUT = {
@@ -45,7 +45,9 @@ export const FACILITIES = [
   { icon: 'cctv', enabled: true, title: { en: 'CCTV security', mr: 'CCTV सुरक्षा' } },
   { icon: 'newspaper', enabled: true, title: { en: 'Newspaper & reference corner', mr: 'वृत्तपत्र व संदर्भ कोपरा' } },
   { icon: 'lock', enabled: true, title: { en: 'Lockers', mr: 'लॉकर' } },
-  { icon: 'clock', enabled: true, title: { en: 'Long study hours', mr: 'दीर्घ अभ्यास वेळ' } },
+  { icon: 'armchair', enabled: true, title: { en: 'Doctor Ortho Chair', mr: 'डॉक्टर ऑर्थो खुर्ची' } },
+  { icon: 'zap', enabled: true, title: { en: 'Electricity power backup', mr: 'विद्युत पॉवर बॅकअप' } },
+  { icon: 'clock', enabled: true, title: { en: 'Open 24/7', mr: '२४/७ सुरू' } },
   { icon: 'bath', enabled: true, title: { en: 'Washrooms', mr: 'स्वच्छतागृह' } },
   { icon: 'parking', enabled: true, title: { en: 'Parking', mr: 'पार्किंग' } },
 ];
@@ -60,8 +62,6 @@ export const HALLS = [
 export const PLANS: { id: string; title: L; period: L; price: number | null; popular?: boolean }[] = [
   { id: 'monthly', title: { en: 'Monthly', mr: 'मासिक' }, period: { en: '1 month', mr: '१ महिना' }, price: null },
   { id: 'quarterly', title: { en: 'Quarterly', mr: 'त्रैमासिक' }, period: { en: '3 months', mr: '३ महिने' }, price: null, popular: true },
-  { id: 'half', title: { en: 'Half-yearly', mr: 'सहामाही' }, period: { en: '6 months', mr: '६ महिने' }, price: null },
-  { id: 'yearly', title: { en: 'Yearly', mr: 'वार्षिक' }, period: { en: '12 months', mr: '१२ महिने' }, price: null },
 ];
 
 export const PLAN_FEATURES: L[] = [
@@ -73,12 +73,13 @@ export const PLAN_FEATURES: L[] = [
 
 /** Gallery: swap the files in /public/gallery with real photos (keep names or edit here). */
 export const GALLERY = [
-  { src: '/gallery/hall-1.jpg', alt: 'Study hall with rows of desks (illustration)', w: 800, h: 600 },
-  { src: '/gallery/hall-2.jpg', alt: 'Standard hall desks (illustration)', w: 800, h: 600 },
-  { src: '/gallery/hall-3.jpg', alt: 'Regular hall (illustration)', w: 800, h: 600 },
-  { src: '/gallery/hall-4.jpg', alt: 'Girls hall (illustration)', w: 800, h: 600 },
-  { src: '/gallery/hall-5.jpg', alt: 'Reading area (illustration)', w: 800, h: 600 },
-  { src: '/gallery/hall-6.jpg', alt: 'Silent study space (illustration)', w: 800, h: 600 },
+  { src: '/gallery/reception.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Reception & Office', w: 800, h: 600 },
+  { src: '/gallery/main-hall.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Main Study Hall', w: 800, h: 640 },
+  { src: '/gallery/general-section.jpg', alt: 'Navnirman Abhyasika Shakha 2 – General Study Section', w: 800, h: 640 },
+  { src: '/gallery/girls-hall.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Separate Girls Hall', w: 800, h: 640 },
+  { src: '/gallery/mpsc-girls-section.jpg', alt: 'Navnirman Abhyasika Shakha 2 – MPSC/UPSC & Girls Section', w: 800, h: 640 },
+  { src: '/gallery/reserved-desk.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Reserved Study Desk', w: 800, h: 600 },
+  { src: '/gallery/individual-desk.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Individual Study Desk', w: 800, h: 600 },
 ];
 
 /** SAMPLE testimonials — replace with real ones. */
@@ -89,7 +90,7 @@ export const TESTIMONIALS: { name: string; role: L; text: L }[] = [
 ];
 
 export const FAQS: { q: L; a: L }[] = [
-  { q: { en: 'What are the timings?', mr: 'वेळ काय आहे?' }, a: { en: 'Both branches are open 6:00 AM – 11:00 PM (confirm on call as timings may be updated).', mr: 'दोन्ही शाखा सकाळी ६:०० ते रात्री ११:०० खुल्या आहेत (वेळेत बदल असू शकतो, कृपया फोनवर खात्री करा).' } },
+  { q: { en: 'What are the timings?', mr: 'वेळ काय आहे?' }, a: { en: 'All 3 branches are open 24/7 (confirm on call as timings may be updated).', mr: 'तिन्ही शाखा २४/७ खुल्या आहेत (वेळेत बदल असू शकतो, कृपया फोनवर खात्री करा).' } },
   { q: { en: 'How do I take admission?', mr: 'प्रवेश कसा घ्यावा?' }, a: { en: 'Call or WhatsApp us, visit a branch, choose a hall and plan, and your desk is reserved.', mr: 'आम्हाला कॉल/WhatsApp करा, शाखेला भेट द्या, हॉल व प्लॅन निवडा — तुमचा डेस्क राखीव होईल.' } },
   { q: { en: 'Which documents are needed?', mr: 'कोणती कागदपत्रे लागतात?' }, a: { en: 'Usually a photo ID and a passport-size photo. Please confirm with the branch.', mr: 'साधारणपणे ओळखपत्र आणि पासपोर्ट फोटो. कृपया शाखेत खात्री करा.' } },
   { q: { en: 'Is the girls hall safe?', mr: 'गर्ल्स हॉल सुरक्षित आहे का?' }, a: { en: 'Yes. It is a separate hall with CCTV monitoring.', mr: 'होय. हा स्वतंत्र हॉल असून CCTV निगराणी आहे.' } },
@@ -108,12 +109,12 @@ export const HERO_TEXT = {
 };
 
 export const STRIP: { icon: string; title: L; sub: L }[] = [
-  { icon: 'users', title: { en: '107', mr: '१०७' }, sub: { en: 'Study Desks', mr: 'अभ्यास डेस्क' } },
-  { icon: 'building', title: { en: '2', mr: '२' }, sub: { en: 'Branches', mr: 'शाखा' } },
+  { icon: 'users', title: { en: '210', mr: '२१०' }, sub: { en: 'Study Desks', mr: 'अभ्यास डेस्क' } },
+  { icon: 'building', title: { en: '3', mr: '३' }, sub: { en: 'Branches', mr: 'शाखा' } },
   { icon: 'wifi', title: { en: 'High Speed', mr: 'हाय स्पीड' }, sub: { en: 'Wi-Fi', mr: 'Wi-Fi' } },
   { icon: 'cctv', title: { en: 'CCTV', mr: 'CCTV' }, sub: { en: 'Surveillance', mr: 'निगराणी' } },
-  { icon: 'snowflake', title: { en: 'AC / Fresh Air', mr: 'AC / खेळती हवा' }, sub: { en: 'Comfortable halls', mr: 'आरामदायी हॉल' } },
-  { icon: 'coffee', title: { en: 'Clean & Quiet', mr: 'स्वच्छ व शांत' }, sub: { en: 'Environment', mr: 'वातावरण' } },
+  { icon: 'armchair', title: { en: 'Doctor Ortho', mr: 'डॉक्टर ऑर्थो' }, sub: { en: 'Ortho Chair', mr: 'आरामदायी खुर्ची' } },
+  { icon: 'zap', title: { en: '24/7 Open', mr: '२४/७ सुरू' }, sub: { en: 'Power Backup', mr: 'पॉवर बॅकअप' } },
 ];
 
 export const WHY_POINTS: L[] = [
@@ -159,7 +160,9 @@ export const FACILITY_DESC: Record<string, L> = {
   cctv: { en: 'Camera monitored for everyone’s safety', mr: 'सर्वांच्या सुरक्षेसाठी कॅमेरा निगराणी' },
   newspaper: { en: 'Daily newspapers and reference material', mr: 'रोजची वृत्तपत्रे व संदर्भ साहित्य' },
   lock: { en: 'Keep your books and belongings safe', mr: 'पुस्तके व वस्तू सुरक्षित ठेवा' },
-  clock: { en: 'Study at your own pace through the day', mr: 'दिवसभर तुमच्या गतीने अभ्यास करा' },
+  armchair: { en: 'Ergonomic Doctor Ortho Chairs for long study comfort', mr: 'दीर्घ अभ्यासाच्या आरामासाठी डॉक्टर ऑर्थो खुर्च्या' },
+  zap: { en: 'Uninterrupted electricity power backup 24/7', mr: '२४/७ अखंड विद्युत पॉवर बॅकअप' },
+  clock: { en: 'Open 24/7 — study at your own pace', mr: '२४/७ सुरू — तुमच्या सोयीनुसार अभ्यास करा' },
   bath: { en: 'Clean and well-kept washrooms', mr: 'स्वच्छ व नीटनेटकी स्वच्छतागृहे' },
   parking: { en: 'Space to park your vehicle', mr: 'वाहन उभे करण्यासाठी जागा' },
 };

@@ -5,6 +5,7 @@
   "whatsapp": "WhatsApp",
   "directions": "Directions",
   "getDirections": "Get Directions",
+  "visitBranch": "Visit Branch",
   "skip": "Skip to content",
   "hero": {"h1":"तुमच्या यशाचा पाया — नवनिर्माण अभ्यासिका","sub":"Your foundation for success.","book":"Book a Seat on WhatsApp","callCta":"Call {phone}"},
   "sections": {
@@ -13,7 +14,7 @@
     "halls":{"eyebrow":"Halls","title":"Choose your study hall"},
     "fees":{"eyebrow":"Fees & Plans","title":"Simple, flexible plans","note":"Fees depend on the hall. Contact us for the latest fees."},
     "events":{"eyebrow":"Navnirman Events","title":"Seminars, talks & mock tests","host":"Want us to host an event?","hostText":"Organise with us — seminars, guidance sessions and more.","hostBtn":"Event enquiry"},
-    "branches":{"eyebrow":"Branches","title":"Two branches in Malegaon"},
+    "branches":{"eyebrow":"Branches","title":"3 Branches in Malegaon","text":"Navnirman Abhyasika has a total of 3 branches in Malegaon. Visit our Shakha 2 below."},
     "gallery":{"eyebrow":"Gallery","title":"A look inside"},
     "testimonials":{"eyebrow":"Testimonials","title":"What students say"},
     "faq":{"eyebrow":"FAQ","title":"Questions answered"},
