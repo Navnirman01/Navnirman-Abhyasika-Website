@@ -13,7 +13,10 @@ function FlipBook() {
   return (
     <div className="perspective mx-auto h-44 w-36 sm:h-56 sm:w-44" aria-hidden="true">
       <div className="relative h-full w-full" style={{ transformStyle: 'preserve-3d' }}>
-        <div className="absolute inset-0 rounded-r-xl bg-white shadow-soft" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-r-xl border border-navy/10 bg-white p-3 shadow-soft">
+          <img src="/hero-logo.png" alt="Navnirman Abhyasika logo" className="h-24 w-24 rounded-full object-contain drop-shadow-sm sm:h-32 sm:w-32" />
+          <p className="mt-2 text-center font-mr text-[11px] font-bold leading-tight text-navy sm:text-xs">नवनिर्माण अभ्यासिका</p>
+        </div>
         <motion.div
           className="absolute inset-0 origin-left rounded-r-xl bg-gradient-to-br from-navy to-brand p-5 text-white shadow-soft"
           style={{ backfaceVisibility: 'hidden' }}
