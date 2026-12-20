@@ -8,7 +8,6 @@ import MobileBar from './components/MobileBar';
 import Home from './pages/Home';
 import { useI18n } from './i18n';
 
-const Events = lazy(() => import('./pages/Events'));
 const Contact = lazy(() => import('./pages/Contact'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -47,7 +46,6 @@ export default function App() {
       <Suspense fallback={<div className="min-h-screen" />}>
         <Routes>
           <Route path="/" element={<div id="main"><Home /></div>} />
-          <Route path="/events" element={<Events />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

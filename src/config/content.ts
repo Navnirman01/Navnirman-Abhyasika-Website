@@ -8,7 +8,7 @@ export interface L {
 export const COUNTERS = [
   { value: 210, suffix: '', label: { en: 'Study desks', mr: 'अभ्यास डेस्क' } },
   { value: 1, suffix: 'K+', label: { en: 'Students guided', mr: 'मार्गदर्शित विद्यार्थी' } },
-  { value: 5, suffix: '+', label: { en: 'Years of service (placeholder)', mr: 'वर्षांची सेवा (नमुना)' } },
+  { value: 2, suffix: '+', label: { en: 'Years of service', mr: 'वर्षांची सेवा' } },
 ];
 
 export const TRUST_CHIPS: L[] = [
@@ -31,7 +31,6 @@ export const ABOUT = {
   reasons: [
     { icon: 'volume-x', title: { en: 'Silent & focused', mr: 'शांत वातावरण' }, text: { en: 'Strict silence so every hour counts.', mr: 'प्रत्येक तास उपयोगी ठरावा म्हणून कडक शांतता.' } },
     { icon: 'users', title: { en: 'Like-minded peers', mr: 'समविचारी मित्र' }, text: { en: 'Study alongside serious aspirants.', mr: 'गंभीर विद्यार्थ्यांसोबत अभ्यास.' } },
-    { icon: 'mic', title: { en: 'Events & guidance', mr: 'कार्यक्रम व मार्गदर्शन' }, text: { en: 'Seminars, mock tests and talks.', mr: 'सेमिनार, मॉक टेस्ट आणि व्याख्याने.' } },
   ],
 };
 
@@ -41,14 +40,13 @@ export const FACILITIES = [
   { icon: 'wifi', enabled: true, title: { en: 'High-speed Wi-Fi', mr: 'हाय-स्पीड Wi-Fi' } },
   { icon: 'lamp', enabled: true, title: { en: 'Desks with reading light', mr: 'रीडिंग लाईटसह डेस्क' } },
   { icon: 'plug', enabled: true, title: { en: 'Charging points', mr: 'चार्जिंग पॉईंट' } },
-  { icon: 'droplets', enabled: true, title: { en: 'Drinking water', mr: 'पिण्याचे पाणी' } },
+  { icon: 'droplets', enabled: true, title: { en: 'RO / Purified Water', mr: 'RO / शुद्ध पिण्याचे पाणी' } },
   { icon: 'cctv', enabled: true, title: { en: 'CCTV security', mr: 'CCTV सुरक्षा' } },
-  { icon: 'newspaper', enabled: true, title: { en: 'Newspaper & reference corner', mr: 'वृत्तपत्र व संदर्भ कोपरा' } },
   { icon: 'lock', enabled: true, title: { en: 'Lockers', mr: 'लॉकर' } },
   { icon: 'armchair', enabled: true, title: { en: 'Doctor Ortho Chair', mr: 'डॉक्टर ऑर्थो खुर्ची' } },
   { icon: 'zap', enabled: true, title: { en: 'Electricity power backup', mr: 'विद्युत पॉवर बॅकअप' } },
   { icon: 'clock', enabled: true, title: { en: 'Open 24/7', mr: '२४/७ सुरू' } },
-  { icon: 'bath', enabled: true, title: { en: 'Washrooms', mr: 'स्वच्छतागृह' } },
+  { icon: 'bath', enabled: true, title: { en: 'Separate Washrooms', mr: 'स्वतंत्र स्वच्छतागृह' } },
   { icon: 'parking', enabled: true, title: { en: 'Parking', mr: 'पार्किंग' } },
 ];
 
@@ -68,7 +66,7 @@ export const PLAN_FEATURES: L[] = [
   { en: 'Reserved desk', mr: 'राखीव डेस्क' },
   { en: 'Wi-Fi & charging', mr: 'Wi-Fi व चार्जिंग' },
   { en: 'Silent hall access', mr: 'शांत हॉल प्रवेश' },
-  { en: 'Event & seminar updates', mr: 'कार्यक्रमांची माहिती' },
+  { en: '24/7 power backup', mr: '२४/७ पॉवर बॅकअप' },
 ];
 
 /** Gallery: swap the files in /public/gallery with real photos (keep names or edit here). */
@@ -86,7 +84,7 @@ export const GALLERY = [
 export const TESTIMONIALS: { name: string; role: L; text: L }[] = [
   { name: 'Sample Student A', role: { en: 'MPSC aspirant (sample)', mr: 'MPSC विद्यार्थी (नमुना)' }, text: { en: 'The silence and discipline here helped me study 8 hours a day. (Sample review)', mr: 'येथील शांतता आणि शिस्तीमुळे मी रोज ८ तास अभ्यास करू शकलो. (नमुना अभिप्राय)' } },
   { name: 'Sample Student B', role: { en: 'College student (sample)', mr: 'कॉलेज विद्यार्थिनी (नमुना)' }, text: { en: 'The girls hall is safe and comfortable. My parents are relaxed. (Sample review)', mr: 'गर्ल्स हॉल सुरक्षित व आरामदायी आहे. पालक निश्चिंत असतात. (नमुना अभिप्राय)' } },
-  { name: 'Sample Student C', role: { en: 'Police Bharti aspirant (sample)', mr: 'पोलीस भरती विद्यार्थी (नमुना)' }, text: { en: 'The seminars and mock tests keep me motivated. (Sample review)', mr: 'सेमिनार आणि मॉक टेस्टमुळे प्रेरणा टिकून राहते. (नमुना अभिप्राय)' } },
+  { name: 'Sample Student C', role: { en: 'Police Bharti aspirant (sample)', mr: 'पोलीस भरती विद्यार्थी (नमुना)' }, text: { en: 'Fixed desk, study light, and 24/7 power backup keep my preparation on track. (Sample review)', mr: 'फिक्स डेस्क, स्टडी लाईट आणि २४/७ पॉवर बॅकअपमुळे अभ्यास सुरळीत राहतो. (नमुना अभिप्राय)' } },
 ];
 
 export const FAQS: { q: L; a: L }[] = [
@@ -96,7 +94,6 @@ export const FAQS: { q: L; a: L }[] = [
   { q: { en: 'Is the girls hall safe?', mr: 'गर्ल्स हॉल सुरक्षित आहे का?' }, a: { en: 'Yes. It is a separate hall with CCTV monitoring.', mr: 'होय. हा स्वतंत्र हॉल असून CCTV निगराणी आहे.' } },
   { q: { en: 'What are the fees?', mr: 'फी किती आहे?' }, a: { en: 'Fees depend on the hall and plan. Please call or WhatsApp for the latest fees.', mr: 'फी हॉल व प्लॅननुसार बदलते. ताज्या फीसाठी कॉल/WhatsApp करा.' } },
   { q: { en: 'Is there a trial day?', mr: 'ट्रायल दिवस मिळतो का?' }, a: { en: 'Please ask at the branch — we will be happy to arrange a visit.', mr: 'कृपया शाखेत विचारा — भेटीची व्यवस्था करण्यात आम्हाला आनंद होईल.' } },
-  { q: { en: 'How do I register for an event?', mr: 'कार्यक्रमासाठी नोंदणी कशी करावी?' }, a: { en: 'Use the “Register on WhatsApp” button on the event card.', mr: 'कार्यक्रमाच्या कार्डवरील “WhatsApp वर नोंदणी” बटण वापरा.' } },
 ];
 
 /** New-design copy. Edit freely. */
@@ -113,16 +110,23 @@ export const STRIP: { icon: string; title: L; sub: L }[] = [
   { icon: 'building', title: { en: '3', mr: '३' }, sub: { en: 'Branches', mr: 'शाखा' } },
   { icon: 'wifi', title: { en: 'High Speed', mr: 'हाय स्पीड' }, sub: { en: 'Wi-Fi', mr: 'Wi-Fi' } },
   { icon: 'cctv', title: { en: 'CCTV', mr: 'CCTV' }, sub: { en: 'Surveillance', mr: 'निगराणी' } },
-  { icon: 'armchair', title: { en: 'Doctor Ortho', mr: 'डॉक्टर ऑर्थो' }, sub: { en: 'Ortho Chair', mr: 'आरामदायी खुर्ची' } },
-  { icon: 'zap', title: { en: '24/7 Open', mr: '२४/७ सुरू' }, sub: { en: 'Power Backup', mr: 'पॉवर बॅकअप' } },
+  { icon: 'armchair', title: { en: 'Dr. Ortho', mr: 'डॉ. ऑर्थो' }, sub: { en: 'Chairs', mr: 'खुर्च्या' } },
+  { icon: 'clock', title: { en: '24/7', mr: '२४/७' }, sub: { en: 'Open', mr: 'सुरू' } },
+];
+
+export const STRIP_EXTRA: { icon: string; title: L; sub: L }[] = [
+  { icon: 'shield-check', title: { en: 'Separate Girls', mr: 'मुलींसाठी स्वतंत्र' }, sub: { en: 'Section', mr: 'विभाग' } },
+  { icon: 'graduation-cap', title: { en: 'MPSC / UPSC', mr: 'MPSC / UPSC' }, sub: { en: 'Section', mr: 'विभाग' } },
+  { icon: 'book-open', title: { en: 'Reserve / Fix', mr: 'राखीव / फिक्स' }, sub: { en: 'Desk', mr: 'डेस्क' } },
+  { icon: 'zap', title: { en: 'Electricity', mr: 'विद्युत' }, sub: { en: 'Power Backup', mr: 'पॉवर बॅकअप' } },
 ];
 
 export const WHY_POINTS: L[] = [
   { en: 'Silent, distraction-free environment', mr: 'शांत, व्यत्यय-मुक्त वातावरण' },
   { en: 'Comfortable desks with reading light', mr: 'रीडिंग लाईटसह आरामदायी डेस्क' },
   { en: 'Separate, safe hall for girls', mr: 'मुलींसाठी स्वतंत्र, सुरक्षित हॉल' },
-  { en: 'Halls for MPSC and general students', mr: 'MPSC व सामान्य विद्यार्थ्यांसाठी हॉल' },
-  { en: 'Seminars, mock tests & guidance events', mr: 'सेमिनार, मॉक टेस्ट व मार्गदर्शन कार्यक्रम' },
+  { en: 'Halls for MPSC/UPSC students', mr: 'MPSC/UPSC विद्यार्थ्यांसाठी हॉल' },
+  { en: '24/7 open with electricity power backup', mr: '२४/७ सुरू व अखंड विद्युत पॉवर बॅकअप' },
 ];
 
 export const UI2 = {
@@ -156,13 +160,12 @@ export const FACILITY_DESC: Record<string, L> = {
   wifi: { en: 'Fast internet for online classes and research', mr: 'ऑनलाइन अभ्यासासाठी वेगवान इंटरनेट' },
   lamp: { en: 'A personal reading light at every desk', mr: 'प्रत्येक डेस्कवर स्वतंत्र रीडिंग लाईट' },
   plug: { en: 'Power sockets for your laptop and phone', mr: 'लॅपटॉप व मोबाईलसाठी चार्जिंग सोय' },
-  droplets: { en: 'Clean drinking water available', mr: 'स्वच्छ पिण्याचे पाणी उपलब्ध' },
+  droplets: { en: 'Clean RO purified drinking water available', mr: 'स्वच्छ RO शुद्ध पिण्याचे पाणी उपलब्ध' },
   cctv: { en: 'Camera monitored for everyone’s safety', mr: 'सर्वांच्या सुरक्षेसाठी कॅमेरा निगराणी' },
-  newspaper: { en: 'Daily newspapers and reference material', mr: 'रोजची वृत्तपत्रे व संदर्भ साहित्य' },
   lock: { en: 'Keep your books and belongings safe', mr: 'पुस्तके व वस्तू सुरक्षित ठेवा' },
   armchair: { en: 'Ergonomic Doctor Ortho Chairs for long study comfort', mr: 'दीर्घ अभ्यासाच्या आरामासाठी डॉक्टर ऑर्थो खुर्च्या' },
   zap: { en: 'Uninterrupted electricity power backup 24/7', mr: '२४/७ अखंड विद्युत पॉवर बॅकअप' },
   clock: { en: 'Open 24/7 — study at your own pace', mr: '२४/७ सुरू — तुमच्या सोयीनुसार अभ्यास करा' },
-  bath: { en: 'Clean and well-kept washrooms', mr: 'स्वच्छ व नीटनेटकी स्वच्छतागृहे' },
+  bath: { en: 'For ladies and gents', mr: 'महिला आणि पुरुषांसाठी स्वतंत्र' },
   parking: { en: 'Space to park your vehicle', mr: 'वाहन उभे करण्यासाठी जागा' },
 };

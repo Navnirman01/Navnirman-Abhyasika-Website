@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
-import { MapPin, UserPlus, ArrowRight, ShieldCheck, GraduationCap, BookOpen } from 'lucide-react';
+import { MapPin, UserPlus, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import HallIllustration from './HallIllustration';
 import { useI18n } from '../i18n';
 import { SITE } from '../config/siteConfig';
 import { HERO_TEXT, UI2 } from '../config/content';
@@ -34,39 +35,24 @@ export default function Hero() {
             <Link to="/contact" className="btn w-full rounded-full bg-gradient-to-r from-navy via-deep to-brand px-6 py-3.5 text-[15px] text-white shadow-lg shadow-brand/30 transition hover:-translate-y-0.5 hover:shadow-xl sm:w-auto sm:px-7 sm:py-4 sm:text-base"><UserPlus size={18} aria-hidden="true" />{l(UI2.newAdmission)} <span className="flex h-6 w-6 items-center justify-center rounded-full bg-accent text-navy"><ArrowRight size={14} aria-hidden="true" /></span></Link>
             <a href={directionsHref(SITE.branches[0].mapLinkUrl)} target="_blank" rel="noopener noreferrer" className="btn w-full rounded-full border-2 border-brand bg-white px-6 py-3.5 text-[15px] text-brand transition hover:bg-brand hover:text-white sm:w-auto sm:px-7 sm:py-4 sm:text-base"><MapPin size={18} aria-hidden="true" />{l(HERO_TEXT.location)}</a>
           </div>
-          <dl className="mt-6 grid grid-cols-1 gap-2.5 border-t border-navy/10 pt-4 sm:mt-8 sm:flex sm:flex-wrap sm:gap-x-8 sm:gap-y-3 sm:pt-5">
-            {[
-              { I: ShieldCheck, k: { en: 'Separate girls hall', mr: 'मुलींसाठी स्वतंत्र हॉल' }, c: 'bg-leaf' },
-              { I: GraduationCap, k: { en: 'MPSC standard hall', mr: 'MPSC स्टँडर्ड हॉल' }, c: 'bg-brand' },
-              { I: BookOpen, k: { en: 'Reserved study desk', mr: 'राखीव अभ्यास डेस्क' }, c: 'bg-accent' },
-            ].map((s) => (
-              <div key={s.k.en} className="flex items-center gap-3">
-                <dd className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-white sm:h-10 sm:w-10 ${s.c}`}><s.I size={18} aria-hidden="true" /></dd>
-                <dt className="text-sm font-semibold text-navy/75">{l(s.k)}</dt>
-              </div>
-            ))}
-          </dl>
         </motion.div>
       </div>
 
-      {/* logo badge panel matching attached hero design */}
+      {/* photo panel: curved left edge + orange arc, flush right on desktop */}
       <motion.div
-        initial={{ opacity: 0, scale: 0.94 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.7, delay: 0.1 }}
-        className="relative mx-auto mt-4 flex items-center justify-center px-4 lg:absolute lg:inset-y-4 lg:right-0 lg:mt-0 lg:w-[46%] lg:px-8"
+        initial={{ opacity: 0, x: 30 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.8, delay: 0.1 }}
+        className="mx-4 mt-6 h-[240px] rounded-3xl bg-accent p-1.5 sm:mx-6 sm:mt-8 sm:h-[320px] lg:absolute lg:inset-y-8 lg:right-0 lg:mx-0 lg:mt-0 lg:h-auto lg:w-[46%] lg:rounded-l-[9rem] lg:rounded-r-none min-[1400px]:rounded-r-[2.5rem] lg:p-0 lg:pl-2.5"
       >
-        <div className="relative flex aspect-square w-full max-w-[270px] items-center justify-center sm:max-w-[400px] lg:max-w-[470px]">
-          <div className="pointer-events-none absolute inset-0 rounded-full border-2 border-dashed border-accent/55" aria-hidden="true" />
-          <span className="pointer-events-none absolute left-[10%] top-[16%] h-4 w-4 rounded-full bg-[#c91c3a] shadow-sm" aria-hidden="true" />
-          <span className="pointer-events-none absolute right-[2%] top-[30%] h-2.5 w-2.5 rounded-full bg-[#2f8ee5]" aria-hidden="true" />
-          <span className="pointer-events-none absolute bottom-[12%] right-[12%] h-5 w-5 rounded-full bg-accent shadow-sm" aria-hidden="true" />
-          <img
-            src={SITE.heroImage}
-            alt={`${SITE.nameMr} – ${SITE.nameEn} logo`}
-            className="relative z-10 h-[84%] w-[84%] rounded-full object-contain drop-shadow-[0_18px_40px_rgba(20,40,75,0.16)]"
-            {...{ fetchpriority: 'high' }}
-          />
+        <div className="relative h-full w-full overflow-hidden rounded-[1.4rem] bg-[#f3ede1] lg:rounded-l-[8.7rem] lg:rounded-r-none min-[1400px]:rounded-r-[2.3rem]">
+          {SITE.heroImage ? (
+            <img src={SITE.heroImage} alt={`${SITE.nameEn} study hall`} className="h-full w-full object-cover object-[30%_88%] lg:object-[35%_60%]" {...{ fetchpriority: 'high' }} />
+          ) : (
+            <HallIllustration className="h-full w-full" />
+          )}
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-2/5 bg-gradient-to-b from-navy/55 to-transparent" aria-hidden="true" />
+          <p className="pointer-events-none absolute right-5 top-4 -rotate-3 whitespace-pre-line text-right font-serif text-lg font-semibold italic leading-snug text-white drop-shadow-md sm:right-6 sm:top-5 sm:text-3xl">{HERO_TEXT.quote}</p>
         </div>
       </motion.div>
       </div>

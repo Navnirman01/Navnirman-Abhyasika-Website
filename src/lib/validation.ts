@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 export const BRANCH_OPTIONS = ['Shakha 2'] as const;
-export const INTEREST_OPTIONS = ['Seat booking', 'Fees information', 'Event enquiry', 'Girls hall', 'Other'] as const;
+export const INTEREST_OPTIONS = ['Seat booking', 'Fees information', 'Girls hall', 'Other'] as const;
 
 export const contactSchema = z.object({
   name: z.string().trim().min(2, 'nameReq').max(80),
