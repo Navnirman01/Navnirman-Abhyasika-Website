@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://navnirman-abhyasika.vercel.app/sitemap.xml
+Sitemap: https://navnirmanabhyasika.in/sitemap.xml

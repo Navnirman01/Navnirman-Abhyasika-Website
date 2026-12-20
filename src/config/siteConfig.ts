@@ -31,7 +31,7 @@ export const SITE = {
   /** Public site URL used for SEO tags (update after go-live). */
   /** Optional hero photo: put a file in /public (e.g. '/hero.jpg') and set it here. Empty = animated 3D scene. */
   heroImage: '/hero.jpg',
-  siteUrl: 'https://navnirman-abhyasika.vercel.app',
+  siteUrl: 'https://navnirmanabhyasika.in',
 };
 
 export type Branch = (typeof SITE.branches)[number];

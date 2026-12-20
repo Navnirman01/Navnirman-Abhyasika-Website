@@ -1,5 +1,5 @@
 {
-  "nav": {"home":"मुख्यपृष्ठ","about":"आमच्याबद्दल","facilities":"सुविधा","halls":"डेस्क माहिती","fees":"फी","events":"कार्यक्रम","branches":"शाखा","gallery":"गॅलरी","contact":"संपर्क"},
+  "nav": {"home":"मुख्यपृष्ठ","about":"आमच्याबद्दल","founder":"संस्थापक","facilities":"सुविधा","halls":"डेस्क माहिती","fees":"फी","events":"कार्यक्रम","branches":"शाखा","gallery":"गॅलरी","contact":"संपर्क"},
   "callNow": "आता कॉल करा",
   "call": "कॉल",
   "whatsapp": "WhatsApp",
@@ -10,6 +10,7 @@
   "hero": {"h1":"तुमच्या यशाचा पाया — नवनिर्माण अभ्यासिका","sub":"Your foundation for success.","book":"WhatsApp वर सीट बुक करा","callCta":"कॉल करा {phone}"},
   "sections": {
     "about":{"eyebrow":"आमच्याबद्दल","title":"एकाग्रतेसाठी घडवलेली जागा"},
+    "founder":{"eyebrow":"नेतृत्व","title":"आमचे संस्थापक"},
     "facilities":{"eyebrow":"सुविधा","title":"उत्तम अभ्यासासाठी सर्व काही"},
     "halls":{"eyebrow":"हॉल","title":"तुमचा अभ्यास हॉल निवडा"},
     "fees":{"eyebrow":"फी व प्लॅन","title":"सोपे, लवचिक प्लॅन","note":"फी हॉलनुसार बदलते. ताज्या फीसाठी संपर्क करा."},

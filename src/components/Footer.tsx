@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { Heart } from 'lucide-react';
 import Logo from './Logo';
 import { FacebookIcon, InstagramIcon, WhatsAppIcon, YoutubeIcon } from './Icons';
 import { useI18n } from '../i18n';
@@ -19,7 +18,7 @@ export default function Footer() {
       <div className="container-x flex flex-col items-center justify-between gap-6 lg:flex-row">
         <Logo />
         <ul className="flex flex-wrap items-center justify-center text-sm">
-          {[['home', '/'], ['about', '/#about'], ['facilities', '/#facilities'], ['halls', '/#halls'], ['fees', '/#fees'], ['gallery', '/#gallery'], ['contact', '/contact']].map(([k, to], n) => (
+          {[['home', '/'], ['about', '/#about'], ['facilities', '/#facilities'], ['halls', '/#halls'], ['fees', '/#fees'], ['gallery', '/#gallery'], ['contact', '/contact'], ['founder', '/#founder']].map(([k, to], n) => (
             <li key={k} className={n ? 'border-l border-white/25' : ''}><Link to={to} className="inline-flex min-h-[44px] items-center px-3 hover:text-white">{t(`nav.${k}`)}</Link></li>
           ))}
         </ul>
@@ -32,7 +31,17 @@ export default function Footer() {
       <div className="container-x mt-5 flex flex-col items-center justify-between gap-2 border-t border-white/15 pt-4 text-xs text-white/65 sm:flex-row">
         <span className="sm:flex-1" />
         <span>© {new Date().getFullYear()} {SITE.nameEn}. {t('footer.rights')}</span>
-        <span className="flex items-center gap-1 sm:flex-1 sm:justify-end">Designed for a Better Learning Experience <Heart size={13} className="text-red-500" fill="currentColor" aria-hidden="true" /></span>
+        <span className="text-center sm:flex-1 sm:text-right">
+          Developed by{' '}
+          <a
+            href="https://www.sparrowitanddigitalsolutions.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="break-words font-semibold text-accent hover:underline"
+          >
+            www.sparrowitanddigitalsolutions.in
+          </a>
+        </span>
       </div>
     </footer>
   );

@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 import FeatureStrip from '../components/FeatureStrip';
 import WhyRow from '../sections/WhyRow';
 import About from '../sections/About';
+import Founder from '../sections/Founder';
 import Facilities from '../sections/Facilities';
 import Halls from '../sections/Halls';
 import Plans from '../sections/Plans';
@@ -29,6 +30,7 @@ export default function Home() {
       <Gallery />
       <FAQ />
       <ContactSection />
+      <Founder />
       <BottomRow />
     </>
   );

@@ -1,5 +1,5 @@
 {
-  "nav": {"home":"Home","about":"About","facilities":"Facilities","halls":"Desk Details","fees":"Fees","events":"Events","branches":"Branches","gallery":"Gallery","contact":"Contact"},
+  "nav": {"home":"Home","about":"About","founder":"Founder","facilities":"Facilities","halls":"Desk Details","fees":"Fees","events":"Events","branches":"Branches","gallery":"Gallery","contact":"Contact"},
   "callNow": "Call Now",
   "call": "Call",
   "whatsapp": "WhatsApp",
@@ -10,6 +10,7 @@
   "hero": {"h1":"तुमच्या यशाचा पाया — नवनिर्माण अभ्यासिका","sub":"Your foundation for success.","book":"Book a Seat on WhatsApp","callCta":"Call {phone}"},
   "sections": {
     "about":{"eyebrow":"About us","title":"A place built for focus"},
+    "founder":{"eyebrow":"Leadership","title":"Meet Our Founder"},
     "facilities":{"eyebrow":"Facilities","title":"Everything you need to study well"},
     "halls":{"eyebrow":"Halls","title":"Choose your study hall"},
     "fees":{"eyebrow":"Fees & Plans","title":"Simple, flexible plans","note":"Fees depend on the hall. Contact us for the latest fees."},

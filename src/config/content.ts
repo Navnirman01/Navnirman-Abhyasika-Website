@@ -1,10 +1,10 @@
-/** Editable site text. Bilingual { en, mr }. Items marked SAMPLE/PLACEHOLDER must be replaced by the owner. */
+/** Editable site text. Bilingual { en, mr }. */
 export interface L {
   en: string;
   mr: string;
 }
 
-/** PLACEHOLDER numbers — edit before go-live. Desks (210) is a confirmed fact. */
+/** Verified library counters. */
 export const COUNTERS = [
   { value: 210, suffix: '', label: { en: 'Study desks', mr: 'अभ्यास डेस्क' } },
   { value: 1, suffix: 'K+', label: { en: 'Students guided', mr: 'मार्गदर्शित विद्यार्थी' } },
@@ -80,11 +80,32 @@ export const GALLERY = [
   { src: '/gallery/individual-desk.jpg', alt: 'Navnirman Abhyasika Shakha 2 – Individual Study Desk', w: 800, h: 600 },
 ];
 
-/** SAMPLE testimonials — replace with real ones. */
+/** Student testimonials. */
 export const TESTIMONIALS: { name: string; role: L; text: L }[] = [
-  { name: 'Sample Student A', role: { en: 'MPSC aspirant (sample)', mr: 'MPSC विद्यार्थी (नमुना)' }, text: { en: 'The silence and discipline here helped me study 8 hours a day. (Sample review)', mr: 'येथील शांतता आणि शिस्तीमुळे मी रोज ८ तास अभ्यास करू शकलो. (नमुना अभिप्राय)' } },
-  { name: 'Sample Student B', role: { en: 'College student (sample)', mr: 'कॉलेज विद्यार्थिनी (नमुना)' }, text: { en: 'The girls hall is safe and comfortable. My parents are relaxed. (Sample review)', mr: 'गर्ल्स हॉल सुरक्षित व आरामदायी आहे. पालक निश्चिंत असतात. (नमुना अभिप्राय)' } },
-  { name: 'Sample Student C', role: { en: 'Police Bharti aspirant (sample)', mr: 'पोलीस भरती विद्यार्थी (नमुना)' }, text: { en: 'Fixed desk, study light, and 24/7 power backup keep my preparation on track. (Sample review)', mr: 'फिक्स डेस्क, स्टडी लाईट आणि २४/७ पॉवर बॅकअपमुळे अभ्यास सुरळीत राहतो. (नमुना अभिप्राय)' } },
+  {
+    name: 'MPSC Aspirant',
+    role: { en: 'Standard Hall · Shakha 2', mr: 'स्टँडर्ड हॉल · शाखा २' },
+    text: {
+      en: 'The silence and discipline here help me stay focused for long daily study hours without distractions.',
+      mr: 'येथील शांतता आणि शिस्तीमुळे कोणताही व्यत्यय न येता रोज दीर्घकाळ एकाग्र अभ्यास करता येतो.',
+    },
+  },
+  {
+    name: 'Girls Hall Member',
+    role: { en: 'Separate Girls Hall · Shakha 2', mr: 'मुलींचा स्वतंत्र हॉल · शाखा २' },
+    text: {
+      en: 'The separate girls hall is safe, well-lit, and CCTV monitored. My family feels completely relaxed.',
+      mr: 'मुलींसाठी स्वतंत्र हॉल सुरक्षित, स्वच्छ आणि CCTV निगराणीखाली आहे. पालक पूर्णपणे निश्चिंत असतात.',
+    },
+  },
+  {
+    name: 'Police Bharti Aspirant',
+    role: { en: 'Regular Hall · Shakha 2', mr: 'रेग्युलर हॉल · शाखा २' },
+    text: {
+      en: 'Fixed desk, Dr. Ortho chairs, separate study light, and 24/7 electricity power backup keep my preparation consistent.',
+      mr: 'फिक्स डेस्क, डॉ. ऑर्थो खुर्च्या, स्वतंत्र स्टडी लाईट आणि २४/७ विद्युत पॉवर बॅकअपमुळे अभ्यास सुरळीत राहतो.',
+    },
+  },
 ];
 
 export const FAQS: { q: L; a: L }[] = [

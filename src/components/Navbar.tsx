@@ -13,6 +13,7 @@ const LINKS = [
   { key: 'fees', to: '/#fees', match: '#fees' },
   { key: 'gallery', to: '/#gallery', match: '#gallery' },
   { key: 'contact', to: '/contact', match: '/contact' },
+  { key: 'founder', to: '/#founder', match: '#founder' },
 ];
 
 export default function Navbar() {
