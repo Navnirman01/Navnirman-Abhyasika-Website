@@ -83,24 +83,24 @@ export const GALLERY = [
 /** Student testimonials. */
 export const TESTIMONIALS: { name: string; role: L; text: L }[] = [
   {
-    name: 'MPSC Aspirant',
-    role: { en: 'Standard Hall · Shakha 2', mr: 'स्टँडर्ड हॉल · शाखा २' },
+    name: 'P. Patil',
+    role: { en: 'MPSC Aspirant · Standard Hall', mr: 'MPSC विद्यार्थी · स्टँडर्ड हॉल' },
     text: {
       en: 'The silence and discipline here help me stay focused for long daily study hours without distractions.',
       mr: 'येथील शांतता आणि शिस्तीमुळे कोणताही व्यत्यय न येता रोज दीर्घकाळ एकाग्र अभ्यास करता येतो.',
     },
   },
   {
-    name: 'Girls Hall Member',
-    role: { en: 'Separate Girls Hall · Shakha 2', mr: 'मुलींचा स्वतंत्र हॉल · शाखा २' },
+    name: 'S. Deshmukh',
+    role: { en: 'Girls Hall Member · Shakha 2', mr: 'मुलींचा स्वतंत्र हॉल · शाखा २' },
     text: {
       en: 'The separate girls hall is safe, well-lit, and CCTV monitored. My family feels completely relaxed.',
       mr: 'मुलींसाठी स्वतंत्र हॉल सुरक्षित, स्वच्छ आणि CCTV निगराणीखाली आहे. पालक पूर्णपणे निश्चिंत असतात.',
     },
   },
   {
-    name: 'Police Bharti Aspirant',
-    role: { en: 'Regular Hall · Shakha 2', mr: 'रेग्युलर हॉल · शाखा २' },
+    name: 'R. Jadhav',
+    role: { en: 'Police Bharti · Regular Hall', mr: 'पोलीस भरती · रेग्युलर हॉल' },
     text: {
       en: 'Fixed desk, Dr. Ortho chairs, separate study light, and 24/7 electricity power backup keep my preparation consistent.',
       mr: 'फिक्स डेस्क, डॉ. ऑर्थो खुर्च्या, स्वतंत्र स्टडी लाईट आणि २४/७ विद्युत पॉवर बॅकअपमुळे अभ्यास सुरळीत राहतो.',
@@ -113,7 +113,7 @@ export const FAQS: { q: L; a: L }[] = [
   { q: { en: 'How do I take admission?', mr: 'प्रवेश कसा घ्यावा?' }, a: { en: 'Call or WhatsApp us, visit a branch, choose a hall and plan, and your desk is reserved.', mr: 'आम्हाला कॉल/WhatsApp करा, शाखेला भेट द्या, हॉल व प्लॅन निवडा — तुमचा डेस्क राखीव होईल.' } },
   { q: { en: 'Which documents are needed?', mr: 'कोणती कागदपत्रे लागतात?' }, a: { en: 'Usually a photo ID and a passport-size photo. Please confirm with the branch.', mr: 'साधारणपणे ओळखपत्र आणि पासपोर्ट फोटो. कृपया शाखेत खात्री करा.' } },
   { q: { en: 'Is the girls hall safe?', mr: 'गर्ल्स हॉल सुरक्षित आहे का?' }, a: { en: 'Yes. It is a separate hall with CCTV monitoring.', mr: 'होय. हा स्वतंत्र हॉल असून CCTV निगराणी आहे.' } },
-  { q: { en: 'What are the fees?', mr: 'फी किती आहे?' }, a: { en: 'Fees depend on the hall and plan. Please call or WhatsApp for the latest fees.', mr: 'फी हॉल व प्लॅननुसार बदलते. ताज्या फीसाठी कॉल/WhatsApp करा.' } },
+  { q: { en: 'What are the fees?', mr: 'फी किती आहे?' }, a: { en: 'Regular & Girls Hall: ₹600/month (Normal Desk) and ₹700/month (Premium Desk with locker). MPSC/UPSC Section: ₹650/month (Normal Desk) and ₹750/month (Premium Desk with locker). Quarterly plans are also available.', mr: 'रेग्युलर व गर्ल्स हॉल: ₹६००/महिना (नॉर्मल डेस्क) आणि ₹७००/महिना (लॉकरसह प्रीमियम डेस्क). MPSC/UPSC विभाग: ₹६५०/महिना (नॉर्मल डेस्क) आणि ₹७५०/महिना (लॉकरसह प्रीमियम डेस्क). त्रैमासिक प्लॅन देखील उपलब्ध आहेत.' } },
   { q: { en: 'Is there a trial day?', mr: 'ट्रायल दिवस मिळतो का?' }, a: { en: 'Please ask at the branch — we will be happy to arrange a visit.', mr: 'कृपया शाखेत विचारा — भेटीची व्यवस्था करण्यात आम्हाला आनंद होईल.' } },
 ];
 

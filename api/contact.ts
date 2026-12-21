@@ -16,8 +16,8 @@ interface Res {
   json(data: unknown): unknown;
 }
 
-const BRANCHES = ['Shakha 1', 'Shakha 2', 'No preference'] as const;
-const INTERESTS = ['Seat booking', 'Fees information', 'Event enquiry', 'Girls hall', 'Other'] as const;
+const BRANCHES = ['Shakha 2', 'Shakha 1', 'Shakha 3'] as const;
+const INTERESTS = ['Seat booking', 'Fees information', 'Girls hall', 'Other'] as const;
 
 /** Strip HTML tags and control chars, collapse whitespace, cap length. */
 const clean = (max: number) =>

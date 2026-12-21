@@ -74,13 +74,24 @@ export default function Founder() {
                   ))}
                 </div>
 
-                <div className="mt-6 flex items-center justify-center gap-2 text-base font-extrabold text-navy md:justify-start sm:text-lg">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy/5 text-brand">
-                    <Phone size={18} aria-hidden="true" />
-                  </span>
-                  <a href={FOUNDER.phoneTel} className="hover:text-brand">
-                    {FOUNDER.phoneDisplay}
-                  </a>
+                <div className="mt-6 flex flex-col items-center gap-1 md:items-start">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-accent">
+                    {l({ en: 'Founder – For Emergency / Direct Contact Only', mr: 'संस्थापक – फक्त तातडीच्या कामासाठी' })}
+                  </p>
+                  <div className="flex items-center gap-2 text-base font-extrabold text-navy sm:text-lg">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy/5 text-brand">
+                      <Phone size={18} aria-hidden="true" />
+                    </span>
+                    <a href={FOUNDER.phoneTel} className="hover:text-brand">
+                      {FOUNDER.phoneDisplay}
+                    </a>
+                  </div>
+                  <p className="text-xs text-navy/60">
+                    {l({
+                      en: 'For admissions, seats & fees, please call office: +91 91851 56204',
+                      mr: 'प्रवेश, सीट व फीसाठी कृपया ऑफिस नंबरवर कॉल करा: +91 91851 56204',
+                    })}
+                  </p>
                 </div>
 
                 <div className="mt-5 grid grid-cols-1 gap-2.5 sm:flex sm:flex-wrap sm:justify-center md:justify-start">

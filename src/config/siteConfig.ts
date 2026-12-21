@@ -25,12 +25,28 @@ export const SITE = {
       mapLinkUrl: 'https://maps.app.goo.gl/GKa629JTKFvChmiZ7',
       timings: 'Open 24/7',
     },
+    {
+      id: 'shakha-1',
+      name: 'Shakha 1',
+      address: 'बारा बंगला, समर्थ नर्सिंग होम शेजारी, 60 फुटी रोड, सोयगाव, मालेगाव',
+      mapEmbedUrl: 'https://www.google.com/maps?q=Navnirman+Abhyasika+Bara+Bangla+Samarth+Nursing+Home+Soygaon+Malegaon&z=17&output=embed',
+      mapLinkUrl: 'https://maps.app.goo.gl/6Yk3iTrP4Wivk5az8',
+      timings: 'Open 24/7',
+    },
+    {
+      id: 'shakha-3',
+      name: 'Shakha 3',
+      address: 'कॉलेज रोड, गिलानकर नगर, प्रयास हॉस्पिटल शेजारी, सोयगाव, मालेगाव',
+      mapEmbedUrl: 'https://www.google.com/maps?q=HG57%2BPH7+Navnirman+abhyasika+shakha+no.3,+Soygaon,+Malegaon,+Maharashtra+423203&z=17&output=embed',
+      mapLinkUrl: 'https://maps.app.goo.gl/DJQYheQvYXicDWwHA?g_st=ac',
+      timings: 'Open 24/7',
+    },
   ],
   /** Leave '' to hide an icon automatically. */
   social: { instagram: '', facebook: '', youtube: '' },
   /** Public site URL used for SEO tags (update after go-live). */
   /** Optional hero photo: put a file in /public (e.g. '/hero.jpg') and set it here. Empty = animated 3D scene. */
-  heroImage: '/hero.jpg',
+  heroImage: '/gallery/main-hall.jpg',
   siteUrl: 'https://navnirmanabhyasika.in',
 };
 
