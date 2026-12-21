@@ -34,6 +34,7 @@ export default function ContactForm() {
   };
 
   const onSubmit = async (v: ContactValues) => {
+    setSent(v);
     setStatus('sending');
     try {
       const res = await fetch('/api/contact', {
@@ -42,20 +43,23 @@ export default function ContactForm() {
         body: JSON.stringify({ ...v, elapsedMs: Date.now() - started.current, page: window.location.href }),
       });
       if (!res.ok) throw new Error('bad');
-      setSent(v);
       setStatus('success');
     } catch {
       setStatus('error');
     }
   };
 
+  const buildWaMessage = (v: ContactValues | null) =>
+    v
+      ? `नमस्कार! मी ${v.name} (${v.mobile}). मला ${v.branch} - ${v.interest} बद्दल माहिती हवी आहे.${v.message ? ` ${v.message}` : ''}`.trim()
+      : undefined;
+
   if (status === 'success' && sent) {
-    const msg = `Namaskar! I am ${sent.name}. I just sent an enquiry on your website about: ${sent.interest} (${sent.branch}). ${sent.message}`.trim();
     return (
       <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="card p-8 text-center" role="status">
         <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: 'spring', delay: 0.15 }}><CheckCircle2 className="mx-auto text-leaf" size={64} aria-hidden="true" /></motion.div>
         <p className="mt-4 text-xl font-bold">{t('form.success')}</p>
-        <a href={waLink(msg)} target="_blank" rel="noopener noreferrer" className="btn-green mt-6"><WhatsAppIcon width={16} height={16} />{t('form.continueWa')}</a>
+        <a href={waLink(buildWaMessage(sent))} target="_blank" rel="noopener noreferrer" className="btn-green mt-6"><WhatsAppIcon width={16} height={16} />{t('form.continueWa')}</a>
       </motion.div>
     );
   }
@@ -112,7 +116,7 @@ export default function ContactForm() {
           <p className="font-semibold">{t('form.error')}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <a href={telHref} className="btn-blue"><Phone size={16} aria-hidden="true" />{t('form.callInstead')} {SITE.phoneDisplay}</a>
-            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn-green"><WhatsAppIcon width={16} height={16} />{t('form.waInstead')}</a>
+            <a href={waLink(buildWaMessage(sent))} target="_blank" rel="noopener noreferrer" className="btn-green"><WhatsAppIcon width={16} height={16} />{t('form.waInstead')}</a>
           </div>
         </div>
       )}

@@ -14,7 +14,7 @@ function BranchActions({ branch, compact = false }: { branch: Branch; compact?: 
         <Phone size={16} aria-hidden="true" />{t('call')}
       </a>
       <a
-        href={waLink(`Namaskar! I would like to know about ${branch.name} of Navnirman Abhyasika (seats, fees and timings).`)}
+        href={waLink(`नमस्कार! मला नवनिर्माण अभ्यासिका (${branch.name}) बद्दल माहिती हवी आहे.`)}
         target="_blank"
         rel="noopener noreferrer"
         className="btn-green w-full whitespace-nowrap sm:w-auto"

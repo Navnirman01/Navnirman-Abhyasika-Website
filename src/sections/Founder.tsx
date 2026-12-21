@@ -11,7 +11,7 @@ const FOUNDER = {
   tags: ['MSc - Physics', 'BEd', 'TET', 'TAIT'],
   phoneDisplay: '+91 93738 56204',
   phoneTel: 'tel:+919373856204',
-  whatsapp: 'https://wa.me/919373856204?text=' + encodeURIComponent('Namaskar Sir! I would like to connect regarding Navnirman Abhyasika.'),
+  whatsapp: 'https://wa.me/919373856204?text=' + encodeURIComponent('नमस्कार सर! मला नवनिर्माण अभ्यासिकेबद्दल बोलायचे आहे.'),
   callLabel: { en: 'Call Founder', mr: 'संस्थापकांना कॉल करा' },
   waLabel: { en: 'WhatsApp', mr: 'WhatsApp' },
 };

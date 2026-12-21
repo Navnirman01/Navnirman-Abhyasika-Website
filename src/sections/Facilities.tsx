@@ -54,7 +54,7 @@ export default function Facilities() {
                     <h3 className="font-mr text-lg font-extrabold">{l(CTA.title)}</h3>
                     <p className="mt-2 text-sm text-white/80">{l(CTA.text)}</p>
                   </div>
-                  <a href={waLink('Namaskar! I would like to visit Navnirman Abhyasika. Please share details.')} target="_blank" rel="noopener noreferrer" className="btn-accent w-full rounded-full px-5 sm:w-fit"><WhatsAppIcon width={16} height={16} />{l(CTA.btn)}</a>
+                  <a href={waLink('नमस्कार! मला नवनिर्माण अभ्यासिकेला भेट द्यायची आहे, कृपया माहिती द्या.')} target="_blank" rel="noopener noreferrer" className="btn-accent w-full rounded-full px-5 sm:w-fit"><WhatsAppIcon width={16} height={16} />{l(CTA.btn)}</a>
                 </div>
               </Reveal>
             </li>

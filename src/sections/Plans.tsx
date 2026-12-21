@@ -18,7 +18,7 @@ const FEE_CARDS = [
       { label: { en: 'Normal Desk', mr: 'नॉर्मल डेस्क' }, price: 600, locker: false },
       { label: { en: 'Premium Desk', mr: 'प्रीमियम डेस्क' }, price: 700, locker: true },
     ],
-    waMsg: 'Namaskar! I want to enquire about the Regular / Girls Hall fees (₹600 Normal / ₹700 Premium with locker) at Navnirman Abhyasika Shakha 2.',
+    waMsg: 'नमस्कार! मला रेग्युलर / गर्ल्स हॉल फी बद्दल माहिती हवी आहे.',
   },
   {
     id: 'mpsc-upsc',
@@ -31,7 +31,7 @@ const FEE_CARDS = [
       { label: { en: 'Normal Desk', mr: 'नॉर्मल डेस्क' }, price: 650, locker: false },
       { label: { en: 'Premium Desk', mr: 'प्रीमियम डेस्क' }, price: 750, locker: true },
     ],
-    waMsg: 'Namaskar! I want to enquire about the MPSC/UPSC Section fees (₹650 Normal / ₹750 Premium with locker) at Navnirman Abhyasika Shakha 2.',
+    waMsg: 'नमस्कार! मला MPSC / UPSC विभाग फी बद्दल माहिती हवी आहे.',
   },
 ];
 

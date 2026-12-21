@@ -10,7 +10,7 @@ export const SITE = {
   phoneTel: '+919185156204', // for tel: links
   whatsappNumber: '919185156204', // digits only, for wa.me
   whatsappDefaultMessage:
-    'Namaskar! I would like to know more about Navnirman Abhyasika (seat availability, fees and timings).',
+    'नमस्कार! मला नवनिर्माण अभ्यासिकेबद्दल माहिती हवी आहे.',
   email: 'navnirmanabhyasika01@gmail.com',
   city: 'Malegaon, Nashik, Maharashtra',
   /** Used when a branch has no real map link yet — always points to Shakha 2. */
